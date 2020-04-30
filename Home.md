@@ -1,2 +1,2 @@
-Welcome to the discord-lock-out wiki!
-HI
+Welcome to the ZONES wiki!
+
