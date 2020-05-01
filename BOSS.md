@@ -1,0 +1,17 @@
+# BOSS
+## STATS
+50 HP
+## ATTACKS
+### CAPSULES
+* 3 shots
+* ONE SECOND dlay between shots
+* SLOW(ONE SECOND)
+### CHARGED CAPSULES
+* 3 SECOND CHARGE UP TIME
+* FAST (0.7 SECONDS)
+* 3 SECOND COOL DOWN
+* single shot
+### **VOID** **CAPSULE**
+* 5 SECOND CHARGE UP TIME
+* ultra fast (0.4 SECONDS)
+* single shot
