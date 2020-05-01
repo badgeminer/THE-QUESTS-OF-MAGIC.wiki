@@ -1,2 +1,2 @@
-Welcome to the ZONES wiki!
+Welcome to the THE QUESTS OF MAGIC wiki!
 
